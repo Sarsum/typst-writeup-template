@@ -24,9 +24,15 @@
       lang: "en",
   )
 
-  set par(justify: true, spacing: 1.45em)
+  set par(justify: true, spacing: 1.2em)
 
   set page(
+    margin: (
+      //top: 2.5cm,
+      //bottom: 1.5cm,
+      left: 2.25cm,
+      right: 2.25cm,
+    ),
     header: [
       #grid(
         columns: (1fr, auto, 1fr),
